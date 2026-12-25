@@ -1,0 +1,22 @@
+set_pin_assignment  { clk_24m }      { LOCATION = P13; IOSTANDARD = LVCMOS33; PULLTYPE = NONE; }
+
+set_pin_assignment  { fpga_rxd }     { LOCATION = P4;  IOSTANDARD = LVCMOS33; PULLTYPE = PULLUP; }
+set_pin_assignment  { fpga_txd }     { LOCATION = P3;  IOSTANDARD = LVCMOS33; PULLTYPE = NONE; }
+
+set_pin_assignment  { key0_n }       { LOCATION = P51; IOSTANDARD = LVCMOS25; PULLTYPE = PULLUP; }
+set_pin_assignment  { key1_n }       { LOCATION = P52; IOSTANDARD = LVCMOS25; PULLTYPE = PULLUP; }
+
+set_pin_assignment  { HDMI_CLK_P }   { LOCATION = P47; IOSTANDARD = LVDS25; PULLTYPE = NONE; }
+set_pin_assignment  { HDMI_D0_P }    { LOCATION = P49; IOSTANDARD = LVDS25; PULLTYPE = NONE; }
+set_pin_assignment  { HDMI_D1_P }    { LOCATION = P55; IOSTANDARD = LVDS25; PULLTYPE = NONE; }
+set_pin_assignment  { HDMI_D2_P }    { LOCATION = P61; IOSTANDARD = LVDS25; PULLTYPE = NONE; }
+
+set_pin_assignment  { sdcard_cs_n }  { LOCATION = P19; IOSTANDARD = LVCMOS33; PULLTYPE = PULLUP; }   # IO8
+set_pin_assignment  { sdcard_sclk }  { LOCATION = P27; IOSTANDARD = LVCMOS33; PULLTYPE = NONE;   }   # IO10
+set_pin_assignment  { sdcard_mosi }  { LOCATION = P29; IOSTANDARD = LVCMOS33; PULLTYPE = NONE;   }   # IO12
+set_pin_assignment  { sdcard_miso }  { LOCATION = P31; IOSTANDARD = LVCMOS33; PULLTYPE = PULLUP; }   # IO14
+
+set_pin_assignment {param_flash_cs_n} {LOCATION = P69; IOSTANDARD = LVCMOS33; PULLTYPE = PULLUP;}
+set_pin_assignment {param_flash_sclk} {LOCATION = P82; IOSTANDARD = LVCMOS33; PULLTYPE = NONE;}
+set_pin_assignment {param_flash_mosi} {LOCATION = P81; IOSTANDARD = LVCMOS33; PULLTYPE = NONE;}
+set_pin_assignment {param_flash_miso} {LOCATION = P80; IOSTANDARD = LVCMOS33; PULLTYPE = PULLUP;}
